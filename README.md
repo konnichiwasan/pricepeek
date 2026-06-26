@@ -1,5 +1,9 @@
 # pricepeek
 
+![tests](https://github.com/konnichiwasan/pricepeek/actions/workflows/tests.yml/badge.svg)
+
+> Normalize grocery prices to a common per-unit basis (₹/kg, /L, /piece) and rank sellers cheapest-first — a small, dependency-free Python CLI.
+
 Compare grocery prices **fairly**. Sticker prices lie — a 200 g pouch at
 Rs.550 looks cheaper than a 1 kg pack at Rs.1,250 until you do the math. This
 tool normalizes every listing to a common per-unit basis (**Rs./kg**, **Rs./L**,
