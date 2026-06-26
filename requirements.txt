@@ -1,0 +1,10 @@
+# Core CLI has ZERO runtime dependencies (standard library only).
+#
+# The optional pieces below are only needed if you use the scraper scaffold
+# in src/pricepeek/scrapers/ (see README -> "Scrapers").
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# Dev / testing
+pytest>=8.0
